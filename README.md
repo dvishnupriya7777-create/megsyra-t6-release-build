@@ -5,4 +5,4 @@ Domain: App Development (26T-M2-AD) — Megsyra Solutions
 Added Plan Assistant flow, testing verification, and EAS preview build configuration (`eas.json`) for the Megthiran Intern Companion App.
 
 ## Main Project (P01)
-https://github.com/keshhhhuh/megthiran-intern-app.git
+https://github.com/dvishnupriya7777-create/megthiran-intern-app.git
